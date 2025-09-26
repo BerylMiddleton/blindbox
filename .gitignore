@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env*
+
+# Hardhat/Artifacts
+artifacts/
+cache/
+build-info/
+coverage/
+coverage.json
+
+# Editor
+.vscode/
+.idea/
+
+# Videos/large assets
+*.mp4
+*.mov
+
+# Misc
+*.tsbuildinfo
